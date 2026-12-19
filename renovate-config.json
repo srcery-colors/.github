@@ -5,6 +5,7 @@
     "config:best-practices",
     ":label(dependencies)",
     ":semanticCommits",
+    ":disableRateLimiting",
     "customManagers:biomeVersions"
   ],
 
