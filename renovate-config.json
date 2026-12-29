@@ -51,6 +51,12 @@
       "minimumReleaseAge": "7 days"
     },
     {
+      "description": "Propose srcery-palette releases right away: it is our own package and a maintainer approves each release",
+      "matchDatasources": ["npm"],
+      "matchPackageNames": ["@srcery-colors/srcery-palette"],
+      "minimumReleaseAge": "0 days"
+    },
+    {
       "description": "Automerge lock file maintenance",
       "matchUpdateTypes": ["lockFileMaintenance"],
       "automerge": true
